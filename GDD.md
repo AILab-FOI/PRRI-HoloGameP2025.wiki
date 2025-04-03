@@ -4,13 +4,13 @@
 
 **Naziv igre:** HoloGame P  
 **Datum:** 3. travnja 2025.  
-**Inačica:** 1.0  
+**Inačica:** 1.1  
 **Članovi tima:**
 - Lana Maček  
 - Domagoj Lovošević  
 - Tin Muhar  
-- Marin Vabec 
-- Josip Novak   
+- Marin Vabec
+- Josip Novak
 - Robert Domgjonaj  
 
 ---
@@ -24,19 +24,19 @@
 ## 3. Sažetak
 
 ### Koncept igre
-*HoloGame P* je 3D steampunk platformer dizajniran za inovativnu piramidalnu zaslonsku platformu koja koristi Pepper's Ghost efekt za hologramski prikaz. Igra omogućuje više igrača da simultano upravljaju likovima pomoću mobilnih uređaja povezanih na konzolu putem bežične pristupne točke.
+*HoloGame P* je 3D steampunk platformer dizajniran za inovativnu piramidalnu zaslonsku platformu koja koristi Pepper's Ghost efekt za prikaz sadržaja u obliku "holograma". Igra se igra u **singleplayer** modu, a korisnik upravlja likom pomoću mobilnog uređaja spojenog na konzolu putem bežične pristupne točke.
 
 ### Jedinstvenost
-- Hologramski prikaz unutar piramidalnog zaslona  
-- Mobilni uređaji kao gamepad kontroleri  
-- Steampunk UI i grafika  
-- Multiplayer podrška  
+- Prikaz igre u "hologramskoj" piramidi  
+- Interakcija putem mobilnog uređaja (web-based gamepad)  
+- Steampunk vizualni identitet  
+- Sučelje i gameplay dizajnirani za specifičnu fizičku platformu  
 
 ### Ciljna publika
 - Casual igrači  
-- Posjetitelji izložbi i edukativnih događanja  
-- Ljubitelji steampunka  
-- Studenti  
+- Posjetitelji izložbi i interaktivnih instalacija  
+- Ljubitelji steampunka i retro tehnologije  
+- Studenti i edukativne demonstracije  
 
 ---
 
@@ -44,68 +44,65 @@
 
 ### Osnovne mehanike igre
 - Kretanje, skakanje, izbjegavanje prepreka  
-- Skupljanje gear-ova  
-- Aktivacija strojeva za otvaranje prolaza  
-- Do 4 igrača simultano  
+- Skupljanje gear-ova (mehaničkih dijelova)  
+- Aktivacija strojeva za napredak kroz razine  
 
 ### Progresija igre
-- **Level 1 – Radionica**: malo platformi, uvodna mehanika  
-- **Level 2 – Parna tvornica**: srednja kompleksnost, rotirajuće platforme  
-- **Level 3 – Leteći brod**: najviše platformi, vertikalna navigacija  
+- **Level 1 – Radionica**: početna razina s malim brojem platformi  
+- **Level 2 – Parna tvornica**: srednja težina, više prepreka i pokretnih platformi  
+- **Level 3 – Leteći brod**: najzahtjevnija razina s najvećim brojem platformi i vertikalnom navigacijom  
 
 ### Izazovi i nagrade
-- Izbjegavanje pare i mehaničkih zamki  
-- Gear-ovi otključavaju napredak  
-- Tajne prostorije  
-- Bodovanje po vremenu i sakupljenim gear-ovima  
+- Izbjegavanje parne pare, rotirajućih strojeva i pokretnih prepreka  
+- Prikupljanje gear-ova otključava prolaze i bonus točke  
+- Igrač se nagrađuje bodovima za brzinu i preciznost  
 
 ### UI/UX
-- Virtualni gamepad preko mobilne web aplikacije  
-- HUD: vrijeme, gear count, health  
-- Glavno sučelje i splash screen u steampunk stilu  
+- Mobilni uređaj prikazuje virtualni gamepad s tipkama za kretanje i skakanje  
+- Na zaslonu: HUD s brojem skupljenih gear-ova, vremenom i zdravljem  
+- Glavno sučelje i splash screen oblikovani u steampunk stilu  
 
 ---
 
 ## 5. Priča i okružje
 
 ### Narativ
-Igrači su mehaničari koji moraju ponovno pokrenuti središnji parni reaktor koji održava četiri steampunk grada.
+U svijetu vođenom parnim strojevima, glavni lik mora proći kroz zaboravljene industrijske objekte i ponovno pokrenuti centralni reaktor koji održava ravnotežu u gradu.
 
 ### Postavke svijeta
-Steampunk industrijska civilizacija s mehaničkim sustavima, dimom i bakrenim cijevima.
+- Industrijsko steampunk okruženje s bakrom, zupčanicima i parom  
+- Svaki level smješten u drugačiji aspekt steampunk infrastrukture (radionica, tvornica, zračni brod)  
 
-### Likovi
-- **MechBoy**: balansiran lik  
-- **Spark**: brz, ali slab  
-- **Boiler**: spor, može gurati objekte  
-- **GearGirl**: skače više, penje se lakše  
+### Lik
+- Jedan igrivi lik: neutralni protagonist bez posebnih moći ili power-upova  
 
 ---
 
 ## 6. Vizuali
 
 ### Vizualni stil
-- Steampunk: mesing, zupčanici, dim, kontrastni prikaz  
-- Naglasak na jasnoću za hologramski prikaz  
+- Steampunk elementi: zupčanici, cijevi, dim, starinske teksture  
+- Visoki kontrast i jasan prikaz zbog ograničenja hologramskog prikaza  
 
-### Dizajn likova
-- Karikirani likovi s naočalama, cilindrima i alatima  
+### Dizajn lika
+- Lik obučen u mehaničarsku odjeću s karakterističnim steampunk dodacima (npr. zaštitne naočale, remenje)
 
 ### Dizajn okružja
-- **Level 1**: radionica s drvenim i metalnim platformama  
-- **Level 2**: parna tvornica s cijevima i ventilima  
-- **Level 3**: zračni brod s visećim platformama  
+- **Level 1**: jednostavna radionica s nekoliko platformi  
+- **Level 2**: kompleksna tvornica s mehaničkim opasnostima  
+- **Level 3**: leteći brod s nestabilnim i visećim platformama  
 
 ---
 
 ## 7. Zvuk i glazba
 
 ### Zvučni efekti
-- Para, klikovi, aktivacija strojeva, skakanje, kolizije  
+- Parni zvukovi, mehanički klikovi, otvaranje vrata, aktivacija strojeva  
+- Zvukovi skoka, slijetanja i sudara s preprekama  
 
 ### Glazba
-- Industrijski steampunk soundtrack s retro instrumentima  
-- Svaki level ima vlastitu temu  
+- Steampunk soundtrack s retro industrijskim instrumentima  
+- Svaki level ima jedinstvenu glazbenu temu  
 
 ---
 
@@ -113,19 +110,18 @@ Steampunk industrijska civilizacija s mehaničkim sustavima, dimom i bakrenim ci
 
 ### Game Engine
 - Blender Game Engine (UPBGE)  
-- Python za gameplay i automatizaciju  
+- Programski jezik: Python  
 
 ### Platforme
-- Linux konzola (Ubuntu)  
-- Piramidalni zaslon (Pepper’s Ghost)  
-- Mobilni uređaji kao kontroleri  
+- Linux-based konzola s piramidalnim prikazom  
+- Mobilni uređaji kao kontroleri putem lokalne web aplikacije  
 
 ### Sustavski zahtjevi
 - OS: Ubuntu  
 - CPU: Intel i7  
 - GPU: GTX 1660 SUPER  
 - RAM: 16 GB  
-- Softver: UPBGE, Python (pyautogui, flask, socket)
+- Softver: UPBGE, Python (`pyautogui`, `flask`, `socket`)  
 
 ---
 
@@ -134,49 +130,50 @@ Steampunk industrijska civilizacija s mehaničkim sustavima, dimom i bakrenim ci
 ### Ključne točke
 - **Tjedan 2**: Odabir voditelja  
 - **Tjedan 3**: Projektni plan i GDD  
-- **Tjedni 4-10**: Izrada levela i mehanika  
-- **Tjedni 11-12**: Testiranje s konzolom  
-- **Tjedni 13-14**: Završni poliranje  
-- **Tjedni 15-16**: Dokumentacija i objava  
+- **Tjedni 4–10**: Izrada levela, mehanika i testiranje sučelja  
+- **Tjedni 11–12**: Integracija s konzolom i testiranje  
+- **Tjedni 13–14**: Završno poliranje vizuala i zvuka  
+- **Tjedni 15–16**: Dokumentacija, prezentacija, objava  
 
 ### Pregled proračuna
-- Softver: besplatan  
-- Asseti: Open source / AI generirani  
-- Hardver: postojeća oprema  
+- Softver: open source (Blender, UPBGE)  
+- Asseti: besplatni / AI generirani uz poštivanje licenci  
+- Hardver: korištenje postojeće opreme  
 
 ### Analiza rizika
-- Problemi s prikazom u piramidi  
-- Kašnjenje asseta → fallback rješenja  
-- Mrežne smetnje → više testova  
+- Prikaz na piramidalnom zaslonu može zahtijevati prilagodbe  
+- Potencijalni problemi s mobilnim povezivanjem  
+- Vremenska ograničenja – fallback na gotove assete ako zatreba  
 
 ---
 
 ## 10. Marketing i monetizacija
 
 ### Marketinška strategija
-- itch.io objava  
-- Demo na prezentaciji  
-- Promotivni video s hologramskim prikazom  
+- Objava na itch.io  
+- Video demonstracija rada u piramidi  
+- Prezentacija na fakultetu  
 
 ### Monetizacija
 - Igra nije komercijalna  
-- Potencijal za showcase i edukaciju  
+- Potencijal za edukativne i promotivne demonstracije  
 
 ---
 
 ## 11. Dodaci
 
 ### Reference
-- *Machinarium*, *SteamWorld Dig*, *LittleBigPlanet*  
+- Inspiracija: *Machinarium*, *SteamWorld Dig*, *LittleBigPlanet*  
+- Moodboard: Pinterest kolekcija steampunk referenci  
 
 ### Izvori i licence
-- Asseti: OpenGameArt, Kenney.nl, AI generirani (CC0, GPL itd.)  
-- Glazba: Free Music Archive (besplatna licenca)
+- Asseti: OpenGameArt, Kenney.nl, AI generirani (CC0, GPL)  
+- Glazba: Free Music Archive, licencirano za nekomercijalnu upotrebu  
 
 ### Rječnik
-- **Gear**: Kolekcionabil u igri  
-- **UPBGE**: Blender Game Engine fork  
-- **Splash screen**: Uvodna slika igre  
+- **Gear**: Kolekcionabilni objekt koji igrač prikuplja  
+- **UPBGE**: Blender Game Engine fork s podrškom za modernije značajke  
+- **Pepper's Ghost**: Iluzija projekcije korištena za prikaz "holograma"  
 
 ### Dnevnik promjena
-- **v1.0 – 03.04.2025.**: Inicijalna verzija GDD-a
+- **v1.0 – 03.04.2025.**: Prva verzija  
