@@ -1,206 +1,182 @@
-HoloGame P – Game Design Document (GDD)
-1. Naslovna stranica
-Naziv igre: HoloGame P
-Datum: 3. travnja 2025.
-Inačica: 1.0
-Članovi tima:
+# HoloGame P – Game Design Document (GDD)
 
-Lana Maček
+## 1. Naslovna stranica
 
-Domagoj Lovošević
+**Naziv igre:** HoloGame P  
+**Datum:** 3. travnja 2025.  
+**Inačica:** 1.0  
+**Članovi tima:**
+- Lana Maček  
+- Domagoj Lovošević  
+- Tin Muhar  
+- Marin Vabec 
+- Josip Novak   
+- Robert Domgjonaj  
 
-Tin Muhar
+---
 
-Marin Vabec
+## 2. Sadržaj
 
-Robert Domgjonaj
+*(Automatski generiran putem alata ili ručno popunjen kasnije)*
 
-Josip Novak
+---
 
-2. Sadržaj
-(Automatski generiran putem alata ili ručno popunjen kasnije)
+## 3. Sažetak
 
-3. Sažetak
-Koncept igre
-HoloGame P je 3D steampunk platformer dizajniran za inovativnu piramidalnu zaslonsku platformu koja koristi Pepper's Ghost efekt za hologramski prikaz. Igra omogućuje više igrača da simultano upravljaju likovima pomoću mobilnih uređaja povezanih na konzolu putem bežične pristupne točke.
+### Koncept igre
+*HoloGame P* je 3D steampunk platformer dizajniran za inovativnu piramidalnu zaslonsku platformu koja koristi Pepper's Ghost efekt za hologramski prikaz. Igra omogućuje više igrača da simultano upravljaju likovima pomoću mobilnih uređaja povezanih na konzolu putem bežične pristupne točke.
 
-Jedinstvenost
-Prikaz igre kao “holograma” unutar piramidalnog zaslona
+### Jedinstvenost
+- Hologramski prikaz unutar piramidalnog zaslona  
+- Mobilni uređaji kao gamepad kontroleri  
+- Steampunk UI i grafika  
+- Multiplayer podrška  
 
-Interakcija preko mobilnog gamepad sučelja
+### Ciljna publika
+- Casual igrači  
+- Posjetitelji izložbi i edukativnih događanja  
+- Ljubitelji steampunka  
+- Studenti  
 
-Steampunk vizualni identitet i sučelje
+---
 
-Paralelna multiplayer podrška
+## 4. Igranje
 
-Ciljna publika
-Casual igrači
+### Osnovne mehanike igre
+- Kretanje, skakanje, izbjegavanje prepreka  
+- Skupljanje gear-ova  
+- Aktivacija strojeva za otvaranje prolaza  
+- Do 4 igrača simultano  
 
-Posjetitelji izložbi/interaktivnih instalacija
+### Progresija igre
+- **Level 1 – Radionica**: malo platformi, uvodna mehanika  
+- **Level 2 – Parna tvornica**: srednja kompleksnost, rotirajuće platforme  
+- **Level 3 – Leteći brod**: najviše platformi, vertikalna navigacija  
 
-Ljubitelji steampunka i retro tehnologije
+### Izazovi i nagrade
+- Izbjegavanje pare i mehaničkih zamki  
+- Gear-ovi otključavaju napredak  
+- Tajne prostorije  
+- Bodovanje po vremenu i sakupljenim gear-ovima  
 
-Studenti i edukacijske demonstracije
+### UI/UX
+- Virtualni gamepad preko mobilne web aplikacije  
+- HUD: vrijeme, gear count, health  
+- Glavno sučelje i splash screen u steampunk stilu  
 
-4. Igranje
-Osnovne mehanike igre
-Skakanje, hodanje, izbjegavanje prepreka
+---
 
-Skupljanje mehaničkih dijelova (gear-ova)
+## 5. Priča i okružje
 
-Aktivacija parnih strojeva za otvaranje vrata/mostova
+### Narativ
+Igrači su mehaničari koji moraju ponovno pokrenuti središnji parni reaktor koji održava četiri steampunk grada.
 
-Multiplayer podrška za do 4 igrača
+### Postavke svijeta
+Steampunk industrijska civilizacija s mehaničkim sustavima, dimom i bakrenim cijevima.
 
-Progresija igre
-Level 1 – Radionica: Jednostavan prostor s malo platformi; služi kao tutorial
+### Likovi
+- **MechBoy**: balansiran lik  
+- **Spark**: brz, ali slab  
+- **Boiler**: spor, može gurati objekte  
+- **GearGirl**: skače više, penje se lakše  
 
-Level 2 – Parna tvornica: Umjeren broj platformi, dodaju se pokretne i rotirajuće
+---
 
-Level 3 – Leteći brod: Najkompleksnija razina, više slojeva, vertikalna navigacija
+## 6. Vizuali
 
-Izazovi i nagrade
-Izbjegavanje parne pare i mehaničkih prepreka
+### Vizualni stil
+- Steampunk: mesing, zupčanici, dim, kontrastni prikaz  
+- Naglasak na jasnoću za hologramski prikaz  
 
-Prikupljanje gear-ova za otključavanje prolaza
+### Dizajn likova
+- Karikirani likovi s naočalama, cilindrima i alatima  
 
-Tajne prostorije s bonusima
+### Dizajn okružja
+- **Level 1**: radionica s drvenim i metalnim platformama  
+- **Level 2**: parna tvornica s cijevima i ventilima  
+- **Level 3**: zračni brod s visećim platformama  
 
-Brojanje vremena i bodovanje za natjecateljski aspekt
+---
 
-UI/UX
-Gamepad UI prikazan na mobitelu (virtualne tipke)
+## 7. Zvuk i glazba
 
-HUD u igri: broj gear-ova, vrijeme, health bar
+### Zvučni efekti
+- Para, klikovi, aktivacija strojeva, skakanje, kolizije  
 
-Splash screen i glavno sučelje u steampunk stilu
+### Glazba
+- Industrijski steampunk soundtrack s retro instrumentima  
+- Svaki level ima vlastitu temu  
 
-5. Priča i okružje
-Narativ
-U svijetu gdje parni strojevi pokreću civilizaciju, igrači su mehaničari koji moraju ponovno pokrenuti središnji parni reaktor koji održava balans između četiri steampunk grada.
+---
 
-Postavke svijeta
-Steampunk metropola iz 19. stoljeća, s mješavinom metala, mesinga i drva
+## 8. Tehnički opis
 
-Svaka razina smještena u drugačiji industrijski okoliš
+### Game Engine
+- Blender Game Engine (UPBGE)  
+- Python za gameplay i automatizaciju  
 
-Likovi
-MechBoy (standardni lik, balansiran)
+### Platforme
+- Linux konzola (Ubuntu)  
+- Piramidalni zaslon (Pepper’s Ghost)  
+- Mobilni uređaji kao kontroleri  
 
-Spark (brži, ali slabiji)
+### Sustavski zahtjevi
+- OS: Ubuntu  
+- CPU: Intel i7  
+- GPU: GTX 1660 SUPER  
+- RAM: 16 GB  
+- Softver: UPBGE, Python (pyautogui, flask, socket)
 
-Boiler (sporiji, ali s mogućnošću guranja prepreka)
+---
 
-GearGirl (skače više, lakše se penje)
+## 9. Plan razvoja
 
-6. Vizuali
-Vizualni stil
-Steampunk: mesing, bakar, zupčanici, dim, vintage ekran UI
+### Ključne točke
+- **Tjedan 2**: Odabir voditelja  
+- **Tjedan 3**: Projektni plan i GDD  
+- **Tjedni 4-10**: Izrada levela i mehanika  
+- **Tjedni 11-12**: Testiranje s konzolom  
+- **Tjedni 13-14**: Završni poliranje  
+- **Tjedni 15-16**: Dokumentacija i objava  
 
-Hologramski prikaz stiliziran da naglasi kontraste i konture zbog vidljivosti u piramidi
+### Pregled proračuna
+- Softver: besplatan  
+- Asseti: Open source / AI generirani  
+- Hardver: postojeća oprema  
 
-Dizajn likova
-Karikirani mehaničari s naočalama, čekićima, cilindrima
+### Analiza rizika
+- Problemi s prikazom u piramidi  
+- Kašnjenje asseta → fallback rješenja  
+- Mrežne smetnje → više testova  
 
-Dizajniran s visokim kontrastom zbog projekcije
+---
 
-Dizajni okružja
-Level 1: Radionica – drvene platforme, zupčanici
+## 10. Marketing i monetizacija
 
-Level 2: Parna tvornica – pokretne trake, ventili, dim
+### Marketinška strategija
+- itch.io objava  
+- Demo na prezentaciji  
+- Promotivni video s hologramskim prikazom  
 
-Level 3: Leteći brod – platforme s lancima, visoke kule
+### Monetizacija
+- Igra nije komercijalna  
+- Potencijal za showcase i edukaciju  
 
-7. Zvuk i glazba
-Zvučni efekti
-Zviždanje pare
+---
 
-Mehanički klikovi
+## 11. Dodaci
 
-Skok, sudar, aktivacija strojeva
+### Reference
+- *Machinarium*, *SteamWorld Dig*, *LittleBigPlanet*  
 
-Glazba
-Industrijska steampunk glazba s instrumentima poput harmonike, violine, mehaničkih zvukova
+### Izvori i licence
+- Asseti: OpenGameArt, Kenney.nl, AI generirani (CC0, GPL itd.)  
+- Glazba: Free Music Archive (besplatna licenca)
 
-Svaki level ima svoju glazbenu temu
+### Rječnik
+- **Gear**: Kolekcionabil u igri  
+- **UPBGE**: Blender Game Engine fork  
+- **Splash screen**: Uvodna slika igre  
 
-8. Tehnički opis
-Stroj igre
-Blender Game Engine (UPBGE)
-
-Programski jezik: Python
-
-Platforme
-Specijalizirana konzola s piramidalnim hologramskim prikazom
-
-Mobilni uređaji kao kontroleri putem web sučelja
-
-Sustavski zahtjevi
-Ubuntu OS
-
-GPU: GTX 1660 Super
-
-CPU: Intel i7
-
-Python biblioteke: pyautogui, flask, socket
-
-9. Plan razvoja
-Ključne točke
-Tjedan 2: Odabir voditelja, definiranje uloga
-
-Tjedan 3: Projektni plan i prvi draft GDD-a
-
-Tjedni 4-10: Razvoj levela, implementacija mehanika
-
-Tjedni 11-12: Spajanje s konzolom, testiranje
-
-Tjedni 13-14: Finalizacija grafike i glazbe
-
-Tjedni 15-16: Dokumentacija, prezentacija i objava
-
-Pregled proračuna
-Softver: Blender, UPBGE – besplatni
-
-Asseti: Open source / AI generirani (uz poštivanje licenci)
-
-Hardver: Korištenje već postojeće konzole
-
-Analiza rizika
-⚠ Tehničke poteškoće u prikazu u piramidi – testiranje na hardveru što prije
-
-⚠ Kašnjenje u izradi asseta – fallback na gotove assete
-
-⚠ Mrežni problemi kod mobilnog upravljanja – testiranje više uređaja
-
-10. Marketing i monetizacija
-Marketinška strategija
-Objava na itch.io
-
-Demo na fakultetskoj prezentaciji
-
-Promotivni video sa snimkom gameplaya u piramidi
-
-Strategija monetizacije
-Igra je edukativna i neće se komercijalno prodavati, ali ima potencijal za showcase i daljnji razvoj
-
-11. Dodaci
-Reference
-Inspiracija: Machinarium, SteamWorld Dig, LittleBigPlanet
-
-Vizualni smjer: Pinterest moodboard za steampunk
-
-Izvori i licence
-Asseti: OpenGameArt, Kenney.nl, AI generirani pod CC0 licencama
-
-Glazba: Free Music Archive, pretvoreno u steampunk stil
-
-Rječnik
-Gear: Kolekcionabilni predmet u igri
-
-Splash screen: Uvodni zaslon igre
-
-UPBGE: Blender Game Engine fork s podrškom za modernije mogućnosti
-
-Dnevnik promjena
-v1.0 (3.4.2025.): Prva verzija GDD-a
-
+### Dnevnik promjena
+- **v1.0 – 03.04.2025.**: Inicijalna verzija GDD-a
