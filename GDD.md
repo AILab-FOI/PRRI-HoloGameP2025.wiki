@@ -147,8 +147,3 @@
 ---
 
 ## 10. Concept art za levele
-
-
-
-### Dnevnik promjena
-- **v1.0 – 10.04.2025.**: Prva verzija  
