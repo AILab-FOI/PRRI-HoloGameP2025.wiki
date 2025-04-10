@@ -2,7 +2,7 @@
 
 ## 1. Naslovna stranica
 
-**Naziv igre:** HoloGame P  
+**Naziv igre:** 
 **Datum:** 3. travnja 2025.  
 **Inačica:** 1.1  
 **Članovi tima:**
@@ -15,16 +15,10 @@
 
 ---
 
-## 2. Sadržaj
-
-*(Automatski generiran putem alata ili ručno popunjen kasnije)*
-
----
-
-## 3. Sažetak
+## 2. Sažetak
 
 ### Koncept igre
-*HoloGame P* je 3D steampunk platformer dizajniran za inovativnu piramidalnu zaslonsku platformu koja koristi Pepper's Ghost efekt za prikaz sadržaja u obliku "holograma". Igra se igra u **singleplayer** modu, a korisnik upravlja likom pomoću mobilnog uređaja spojenog na konzolu putem bežične pristupne točke.
+*HoloGame P* je 3D steampunk platformer dizajniran za inovativnu piramidalnu zaslonsku platformu koja koristi Pepper's Ghost efekt za prikaz sadržaja u obliku holograma. Igra se igra u **singleplayer** modu, a korisnik upravlja likom pomoću mobilnog uređaja spojenog na konzolu putem bežične pristupne točke.
 
 ### Jedinstvenost
 - Prikaz igre u "hologramskoj" piramidi  
@@ -40,7 +34,7 @@
 
 ---
 
-## 4. Igranje
+## 3. Igranje
 
 ### Osnovne mehanike igre
 - Kretanje, skakanje, izbjegavanje prepreka  
@@ -48,49 +42,37 @@
 - Aktivacija strojeva za napredak kroz razine  
 
 ### Progresija igre
-- **Level 1 – Radionica**: početna razina s malim brojem platformi  
-- **Level 2 – Parna tvornica**: srednja težina, više prepreka i pokretnih platformi  
-- **Level 3 – Leteći brod**: najzahtjevnija razina s najvećim brojem platformi i vertikalnom navigacijom  
+- **Level 1 – Podrumski level: početna razina s malim brojem platformi, nekoliko osnovnih prepreka i polugom. SLuži za učenje mehanika i kretnji. 
+- **Level 2 – Skladište: srednja težina, više prepreka, platforme se "ruše", skrivene sobe.  
+- **Level 3 – Proizvodna linija: najzahtjevnija razina s najvećim brojem platformi, pomičnim platformama i preprekama, zanimljivim zagonetkama.
 
 ### Izazovi i nagrade
-- Izbjegavanje parne pare, rotirajućih strojeva i pokretnih prepreka  
-- Prikupljanje gear-ova otključava prolaze i bonus točke  
-- Igrač se nagrađuje bodovima za brzinu i preciznost  
+- Rješavanje "zagonetki" pomoću poluga, skrivenih soba, cijevi, pomičnih platforma
+- Prikupljanje novčića čime se gledaju bodovi
+- Izbjegavanje prepreka
+- Igrač se nagrađuje bodovima za brzinu i količinu sakupljenih novčića
 
 ### UI/UX
-- Mobilni uređaj prikazuje virtualni gamepad s tipkama za kretanje i skakanje  
-- Na zaslonu: HUD s brojem skupljenih gear-ova, vremenom i zdravljem  
-- Glavno sučelje i splash screen oblikovani u steampunk stilu  
+- Mobilni uređaj prikazuje virtualni gamepad s tipkama za kretanje, skakanje i interakciju
+- Na zaslonu: HUD s brojem skupljenih novčića, vremenom i brojem života
+- Glavni UI igre u steampunk stilu
 
 ---
 
-## 5. Priča i okružje
 
-### Narativ
-U svijetu vođenom parnim strojevima, glavni lik mora proći kroz zaboravljene industrijske objekte i ponovno pokrenuti centralni reaktor koji održava ravnotežu u gradu.
-
-### Postavke svijeta
-- Industrijsko steampunk okruženje s bakrom, zupčanicima i parom  
-- Svaki level smješten u drugačiji aspekt steampunk infrastrukture (radionica, tvornica, zračni brod)  
-
-### Lik
-- Jedan igrivi lik: neutralni protagonist bez posebnih moći ili power-upova  
-
----
-
-## 6. Vizuali
+## 4. Vizuali
 
 ### Vizualni stil
-- Steampunk elementi: zupčanici, cijevi, dim, starinske teksture  
-- Visoki kontrast i jasan prikaz zbog ograničenja hologramskog prikaza  
+- Steampunk elementi: zupčanici, cijevi, dim, hrđa, robot
+- Visoki kontrast i jasan prikaz zbog ograničenja hologramskog prikaza
 
 ### Dizajn lika
-- Lik obučen u mehaničarsku odjeću s karakterističnim steampunk dodacima (npr. zaštitne naočale, remenje)
+- 
 
 ### Dizajn okružja
-- **Level 1**: jednostavna radionica s nekoliko platformi  
-- **Level 2**: kompleksna tvornica s mehaničkim opasnostima  
-- **Level 3**: leteći brod s nestabilnim i visećim platformama  
+- **Level 1**: podrumski prostor sa malim brojem platformi i prepreki, nema skrivenih soba ni težih zagonetki
+- **Level 2**: skladišni dio tvornice sa težim preprekama i skrivenim sobama
+- **Level 3**: proizvodni dio tvornice sa pokrenim trakama, parom, težim preprekama i zagonetkama, većim brojem platformi, skrivenim sobama
 
 ---
 
@@ -114,36 +96,36 @@ U svijetu vođenom parnim strojevima, glavni lik mora proći kroz zaboravljene i
 
 ### Platforme
 - Linux-based konzola s piramidalnim prikazom  
-- Mobilni uređaji kao kontroleri putem lokalne web aplikacije  
+- Mobilni uređaji kao kontroler
 
 ### Sustavski zahtjevi
 - OS: Ubuntu  
 - CPU: Intel i7  
 - GPU: GTX 1660 SUPER  
 - RAM: 16 GB  
-- Softver: UPBGE, Python (`pyautogui`, `flask`, `socket`)  
+- Softver: UPBGE, Python
 
 ---
 
 ## 9. Plan razvoja
 
 ### Ključne točke
-- **Tjedan 2**: Odabir voditelja  
-- **Tjedan 3**: Projektni plan i GDD  
-- **Tjedni 4–10**: Izrada levela, mehanika i testiranje sučelja  
-- **Tjedni 11–12**: Integracija s konzolom i testiranje  
-- **Tjedni 13–14**: Završno poliranje vizuala i zvuka  
-- **Tjedni 15–16**: Dokumentacija, prezentacija, objava  
+- **Tjedan 2**: Razvoj projektnog plana
+- **Tjedan 3-12**: Izrada GD dokumenta 
+- **Tjedni 4–5**: Izrada prototipa
+- **Tjedni 6-11**: Glavna implementacija
+- **Tjedni 11**: Testiranje, ispravak pogrešaka i finalna implementacija
+- **Tjedni 12**: Završno testiranje, objava projekta i prezentacija projekta
 
 ### Pregled proračuna
 - Softver: open source (Blender, UPBGE)  
-- Asseti: besplatni / AI generirani uz poštivanje licenci  
+- Asseti: besplatni / samostalno kreirani
 - Hardver: korištenje postojeće opreme  
 
 ### Analiza rizika
-- Prikaz na piramidalnom zaslonu može zahtijevati prilagodbe  
-- Potencijalni problemi s mobilnim povezivanjem  
-- Vremenska ograničenja – fallback na gotove assete ako zatreba  
+- Kašnjenje u razvoju može utjecati na razinu dovršenosti projekta i količinu implementiranih ideja
+- Nepoznavanje programa produljuje vrijeme izrade i povećava rizik kašnjena
+- Loša suradnja i nedostatak komunikacije može smanjiti već male postojeće resurse i otežati izradu jedinstvenog i koherentnog rješenja
 
 ---
 
@@ -151,29 +133,16 @@ U svijetu vođenom parnim strojevima, glavni lik mora proći kroz zaboravljene i
 
 ### Marketinška strategija
 - Objava na itch.io  
-- Video demonstracija rada u piramidi  
+- Demonstracija rada u piramidi  
 - Prezentacija na fakultetu  
-
-### Monetizacija
-- Igra nije komercijalna  
-- Potencijal za edukativne i promotivne demonstracije  
 
 ---
 
 ## 11. Dodaci
 
-### Reference
-- Inspiracija: *Machinarium*, *SteamWorld Dig*, *LittleBigPlanet*  
-- Moodboard: Pinterest kolekcija steampunk referenci  
-
-### Izvori i licence
-- Asseti: OpenGameArt, Kenney.nl, AI generirani (CC0, GPL)  
-- Glazba: Free Music Archive, licencirano za nekomercijalnu upotrebu  
-
 ### Rječnik
-- **Gear**: Kolekcionabilni objekt koji igrač prikuplja  
 - **UPBGE**: Blender Game Engine fork s podrškom za modernije značajke  
 - **Pepper's Ghost**: Iluzija projekcije korištena za prikaz "holograma"  
 
 ### Dnevnik promjena
-- **v1.0 – 03.04.2025.**: Prva verzija  
+- **v1.0 – 10.04.2025.**: Prva verzija  
