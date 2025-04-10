@@ -76,7 +76,7 @@
 
 ---
 
-## 7. Zvuk i glazba
+## 5. Zvuk i glazba
 
 ### Zvučni efekti
 - Parni zvukovi, mehanički klikovi, otvaranje vrata, aktivacija strojeva  
@@ -88,7 +88,7 @@
 
 ---
 
-## 8. Tehnički opis
+## 6. Tehnički opis
 
 ### Game Engine
 - Blender Game Engine (UPBGE)  
@@ -107,7 +107,7 @@
 
 ---
 
-## 9. Plan razvoja
+## 7. Plan razvoja
 
 ### Ključne točke
 - **Tjedan 2**: Razvoj projektnog plana
@@ -129,7 +129,7 @@
 
 ---
 
-## 10. Marketing i monetizacija
+## 8. Marketing i monetizacija
 
 ### Marketinška strategija
 - Objava na itch.io  
@@ -138,11 +138,17 @@
 
 ---
 
-## 11. Dodaci
+## 9. Dodaci
 
 ### Rječnik
 - **UPBGE**: Blender Game Engine fork s podrškom za modernije značajke  
 - **Pepper's Ghost**: Iluzija projekcije korištena za prikaz "holograma"  
+
+---
+
+## 10. Concept art za levele
+
+
 
 ### Dnevnik promjena
 - **v1.0 – 10.04.2025.**: Prva verzija  
