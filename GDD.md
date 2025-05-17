@@ -2,7 +2,7 @@
 
 ## 1. Naslovna stranica
 
-**Naziv igre:** 
+**Naziv igre:** RoboRun
 **Datum:** 3. travnja 2025.  
 **Inačica:** 1.1  
 **Članovi tima:**
