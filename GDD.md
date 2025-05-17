@@ -28,7 +28,7 @@
 
 ### Ciljna publika
 - Casual igrači  
-- Posjetitelji izložbi i interaktivnih instalacija  
+- Posjetitelji FOI-ja 
 - Ljubitelji steampunka i retro tehnologije  
 - Studenti i edukativne demonstracije  
 
@@ -39,22 +39,21 @@
 ### Osnovne mehanike igre
 - Kretanje, skakanje, izbjegavanje prepreka  
 - Skupljanje gear-ova (mehaničkih dijelova)  
-- Aktivacija strojeva za napredak kroz razine  
+- Sakupljanje ključa za napredak kroz razine 
 
 ### Progresija igre
-- **Level 1 – Podrumski level: početna razina s malim brojem platformi, nekoliko osnovnih prepreka i polugom. SLuži za učenje mehanika i kretnji. 
-- **Level 2 – Skladište: srednja težina, više prepreka, platforme se "ruše", skrivene sobe.  
-- **Level 3 – Proizvodna linija: najzahtjevnija razina s najvećim brojem platformi, pomičnim platformama i preprekama, zanimljivim zagonetkama.
+- **Level 1 – Početna razina s malim brojem platformi, nekoliko osnovnih prepreka. SLuži za učenje mehanika i kretnji. 
+- **Level 2 – Srednja razina, više prepreka, interakcija "leverom" za otvaranje nedostupnih područja, skrivene sobe.  
 
 ### Izazovi i nagrade
-- Rješavanje "zagonetki" pomoću poluga, skrivenih soba, cijevi, pomičnih platforma
+- Rješavanje "zagonetki" pomoću poluga, skrivenih soba, cijevi
 - Prikupljanje novčića čime se gledaju bodovi
 - Izbjegavanje prepreka
-- Igrač se nagrađuje bodovima za brzinu i količinu sakupljenih novčića
+- Moguće 3 pogreške za 3 života
 
 ### UI/UX
 - Mobilni uređaj prikazuje virtualni gamepad s tipkama za kretanje, skakanje i interakciju
-- Na zaslonu: HUD s brojem skupljenih novčića, vremenom i brojem života
+- Na zaslonu: HUD s brojem skupljenih novčića i brojem života
 - Glavni UI igre u steampunk stilu
 
 ---
@@ -63,11 +62,11 @@
 ## 4. Vizuali
 
 ### Vizualni stil
-- Steampunk elementi: zupčanici, cijevi, dim, hrđa, robot
+- Steampunk elementi: zupčanici, cijevi, hrđa, robot
 - Visoki kontrast i jasan prikaz zbog ograničenja hologramskog prikaza
 
 ### Dizajn lika
-- 
+- Zahrđali robot koji se može kretati u svim smjerovima i skakati po platformama, sakupljati zupčanike te interactati s polugom i vratima.
 
 ### Dizajn okružja
 - **Level 1**: podrumski prostor sa malim brojem platformi i prepreki, nema skrivenih soba ni težih zagonetki
