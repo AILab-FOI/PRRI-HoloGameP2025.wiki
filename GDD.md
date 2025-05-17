@@ -69,17 +69,15 @@
 - Zahrđali robot koji se može kretati u svim smjerovima i skakati po platformama, sakupljati zupčanike te interactati s polugom i vratima.
 
 ### Dizajn okružja
-- **Level 1**: podrumski prostor sa malim brojem platformi i prepreki, nema skrivenih soba ni težih zagonetki
-- **Level 2**: skladišni dio tvornice sa težim preprekama i skrivenim sobama
-- **Level 3**: proizvodni dio tvornice sa pokrenim trakama, parom, težim preprekama i zagonetkama, većim brojem platformi, skrivenim sobama
+- **Level 1**: prostor sa malim brojem platformi i prepreki, nema skrivenih soba ni težih zagonetki
+- **Level 2**: dio sa težim preprekama i skrivenim sobama
 
 ---
 
 ## 5. Zvuk i glazba
 
 ### Zvučni efekti
-- Parni zvukovi, mehanički klikovi, otvaranje vrata, aktivacija strojeva  
-- Zvukovi skoka, slijetanja i sudara s preprekama  
+- Zvukovi skoka, slijetanja, sakupljanja stvari i sudara s preprekama  
 
 ### Glazba
 - Steampunk soundtrack s retro industrijskim instrumentima  
