@@ -43,8 +43,8 @@
 - Sakupljanje ključa za napredak kroz razine 
 
 ### Progresija igre
-- **Level 1 – Početna razina s malim brojem platformi, nekoliko osnovnih prepreka. SLuži za učenje mehanika i kretnji. 
-- **Level 2 – Srednja razina, više prepreka, interakcija "leverom" za otvaranje nedostupnih područja, skrivene sobe.  
+- **Level 1** – Početna razina s malim brojem platformi, nekoliko osnovnih prepreka. SLuži za učenje mehanika i kretnji. 
+- **Level 2** – Srednja razina, više prepreka, interakcija "leverom" za otvaranje nedostupnih područja, skrivene sobe.  
 
 ### Izazovi i nagrade
 - Rješavanje "zagonetki" pomoću poluga, skrivenih soba, cijevi
@@ -97,10 +97,10 @@
 - Mobilni uređaji kao kontroler
 
 ### Sustavski zahtjevi
-- OS: Ubuntu  
-- CPU: Intel i7  
-- GPU: GTX 1660 SUPER  
-- RAM: 16 GB  
+- OS: Windows ili Linux
+- CPU: 64-bitni četverojezgreni s minimalnom podrškom za SSE2
+- GPU: 2GB VRAM minimum 
+- RAM: 8GB minimum 
 - Softver: UPBGE, Python
 
 ---
