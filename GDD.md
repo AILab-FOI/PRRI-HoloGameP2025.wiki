@@ -19,7 +19,7 @@
 ## 2. Sažetak
 
 ### Koncept igre
-*HoloGame P* je 3D steampunk platformer dizajniran za inovativnu piramidalnu zaslonsku platformu koja koristi Pepper's Ghost efekt za prikaz sadržaja u obliku holograma. Igra se igra u **singleplayer** modu, a korisnik upravlja likom pomoću mobilnog uređaja spojenog na konzolu putem bežične pristupne točke.
+*RoboRun* je 3D steampunk platformer dizajniran za inovativnu piramidalnu zaslonsku platformu koja koristi Pepper's Ghost efekt za prikaz sadržaja u obliku holograma. Igra se igra u **singleplayer** modu, a korisnik upravlja likom pomoću mobilnog uređaja spojenog na konzolu putem bežične pristupne točke.
 
 ### Jedinstvenost
 - Prikaz igre u "hologramskoj" piramidi  
