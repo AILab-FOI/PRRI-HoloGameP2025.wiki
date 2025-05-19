@@ -1,4 +1,4 @@
-# HoloGame P – Game Design Document (GDD)
+# RoboRun – Game Design Document (GDD)
 
 ## 1. Naslovna stranica
 
