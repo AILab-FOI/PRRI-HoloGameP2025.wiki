@@ -131,8 +131,8 @@
 
 ### Marketinška strategija
 - Objava na itch.io  
-- Demonstracija rada u piramidi  
-- Prezentacija na fakultetu  
+- Prikaz igre na ulazu fakulteta FOI 
+- Prezentacija na fakultetu nakon dovršetka i objave igre
 
 ---
 
