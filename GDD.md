@@ -19,7 +19,7 @@
 ## 2. Sažetak
 
 ### Koncept igre
-*RoboRun* je 3D steampunk platformer dizajniran za inovativnu piramidalnu zaslonsku platformu koja koristi Pepper's Ghost efekt za prikaz sadržaja u obliku holograma. Igra se igra u **singleplayer** modu, a korisnik upravlja likom pomoću mobilnog uređaja spojenog na konzolu putem bežične pristupne točke.
+*RoboRun* je 3D steampunk platformer dizajniran za inovativnu piramidalnu zaslonsku platformu koja koristi Pepper's Ghost efekt za prikaz sadržaja u obliku holograma. Igra se igra u **singleplayer** modu, a korisnik upravlja likom pomoću mobilnog uređaja spojenog na konzolu putem bežične pristupne točke. Igrač igra kao mali robot Mossy koji sakuplja zupčanike kako bi popravio svoje zahrđale dijelove te izbjegava prepreke kako ga ne bi dodatno oštetile. Igra sadrži dva levela te igrač ima 3 života koje ako izgubi, mora igru započeti ispočetka.
 
 ### Jedinstvenost
 - Prikaz igre u "hologramskoj" piramidi  
@@ -39,7 +39,7 @@
 
 ### Osnovne mehanike igre
 - Kretanje, skakanje, izbjegavanje prepreka  
-- Skupljanje gear-ova (mehaničkih dijelova)  
+- Skupljanje zupčanika (mehaničkih dijelova)  
 - Sakupljanje ključa za napredak kroz razine 
 
 ### Progresija igre
@@ -47,14 +47,14 @@
 - **Level 2** – Srednja razina, više prepreka, interakcija "leverom" za otvaranje nedostupnih područja, skrivene sobe.  
 
 ### Izazovi i nagrade
-- Rješavanje "zagonetki" pomoću poluga, skrivenih soba, cijevi
-- Prikupljanje novčića čime se gledaju bodovi
+- Rješavanje "zagonetki" pomoću poluga
+- Prikupljanje zupčanika čime se gledaju bodovi
 - Izbjegavanje prepreka
 - Moguće 3 pogreške za 3 života
 
 ### UI/UX
 - Mobilni uređaj prikazuje virtualni gamepad s tipkama za kretanje, skakanje i interakciju
-- Na zaslonu: HUD s brojem skupljenih novčića i brojem života
+- Na zaslonu: HUD s brojem skupljenih zupčanika i brojem života
 - Glavni UI igre u steampunk stilu
 
 ---
@@ -139,9 +139,7 @@
 ## 9. Dodaci
 
 ### Rječnik
-- **UPBGE**: Blender Game Engine fork s podrškom za modernije značajke  
-- **Pepper's Ghost**: Iluzija projekcije korištena za prikaz "holograma"  
+- **UPBGE**: Blender Game Engine s podrškom za modernije značajke  
+- **Pepper's Ghost HoloGame piramida**: Iluzija projekcije korištena za prikaz "holograma"  
 
 ---
-
-## 10. Concept art za levele
