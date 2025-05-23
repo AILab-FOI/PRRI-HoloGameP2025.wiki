@@ -5,7 +5,7 @@
 **Naziv igre:** RoboRun 
 
 **Datum:** 20. svibnja 2025.  
-**Inačica:** 1.1  
+**Inačica:** 1.3.  
 **Članovi tima:**
 - Lana Maček  
 - Domagoj Lovošević  
